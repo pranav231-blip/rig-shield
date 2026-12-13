@@ -1,0 +1,8 @@
+{
+  "$schema": "https://raw.githubusercontent.com/SteamClientHomebrew/Millennium/main/src/sys/plugin-schema.json",
+  "name": "rig-shield",
+  "common_name": "Rig Shield",
+  "description": "PlayBar hardware & driver guard monitor: DDR5 XMP, Afterburner/RTSS, ReBAR, HAGS, Refresh/VRR, Game Mode, NVIDIA Driver/PCIe, Power Plan, and Drive Free Space.",
+  "version": "1.0.0",
+  "backendType": "lua"
+}

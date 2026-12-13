@@ -1,0 +1,7 @@
+node_modules/
+data/
+.millennium/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
